@@ -1,0 +1,22 @@
+@TodoReactApp.Server_HostAddress = http://localhost:5279
+
+### Todo一覧を取得
+GET {{TodoReactApp.Server_HostAddress}}/api/todo
+Accept: application/json
+
+###
+
+### Todoを追加
+POST {{TodoReactApp.Server_HostAddress}}/api/todo
+Content-Type: application/json
+
+{
+  "title": "React画面を作成する"
+}
+
+###
+
+### Todoを完了にする
+PUT {{TodoReactApp.Server_HostAddress}}/api/todo/1/complete
+
+###

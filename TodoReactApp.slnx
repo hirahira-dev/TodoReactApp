@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="todoreactapp.client/todoreactapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TodoReactApp.Server/TodoReactApp.Server.csproj" />
+</Solution>
